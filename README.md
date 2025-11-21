@@ -1,45 +1,33 @@
-# SLM-project-chatbot-
-Local SLM Chatbot (TinyLlama)
+🦙 SLM-project-chatbot-
+Local SLM Chatbot using TinyLlama
 
-A simple, lightweight command-line chatbot that runs a Small Language Model (SLM) locally on your computer. It uses the TinyLlama-1.1B model, which is efficient enough to run on most modern CPUs and standard GPUs.
+Python License: MIT
 
-Features
+A simple, lightweight command-line chatbot running a Small Language Model (SLM) locally. Uses the TinyLlama-1.1B model, suitable for most modern CPUs & GPUs.
 
-Local Privacy: Everything runs on your machine; no data is sent to the cloud.
-
-Streaming: Text generates in real-time, just like ChatGPT.
-
-Context Aware: Remembers previous messages in the conversation.
-
-Lightweight: Uses approximately 600MB - 2GB of RAM.
-
-Prerequisites
-
-You need Python installed.
-
-Install Dependencies:
-Open your terminal/command prompt and run:
+🚀 Features
+Local Privacy: Everything runs on your machine; no cloud required.
+Streaming Output: Replies generate in real-time, ChatGPT style.
+Context Awareness: Remembers previous messages during your session.
+Lightweight: Uses ~600MB–2GB RAM, fit for most laptops/desktops.
+🛠 Prerequisites
+Python (>=3.7)
+📦 Installation
+Open your terminal and run:
 
 pip install torch transformers accelerate colorama
-
-
-How to Run
-
-Save the python script as simple_slm_chatbot.py.
-
-Run the script:
-
+▶️ Usage
+Save the Python script as:
+simple_slm_chatbot.py
+Start chatting:
 python simple_slm_chatbot.py
+💬 Controls
+Send message:   Type and press Enter
+Exit chat:   Type quit or exit
+🖥️ Hardware Tips
+GPU (Nvidia/Mac M-series): Fastest responses
+CPU: Slower, initial model load may take a minute
+📄 License
+This project uses the MIT License.
 
-
-Controls
-
-Type your message and press Enter to chat.
-
-Type quit or exit to stop the program.
-
-Hardware Note
-
-GPU (Nvidia/Mac M-series): fast responses.
-
-CPU: Slower, but functional. The initial load might take a moment.
+Enjoy privacy-first local AI! 🚀
